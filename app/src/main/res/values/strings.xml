@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Syska Moment Time</string>
+    <string name="notification_listener_label">Syska SW100 Watch Notifications</string>
+
+    <!-- Navigation -->
+    <string name="nav_watch">Watch</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_fitness">Fitness</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_alerts">Alerts</string>
+
+    <!-- Watch Dial -->
+    <string name="watch_model_badge">SYSKA SW100</string>
+    <string name="watch_series_badge">MOMENT TIME</string>
+    <string name="cd_watch_dial">Syska SW100 interactive smartwatch dial</string>
+    <string name="cd_watch_crown">Watch side crown button</string>
+    <string name="cd_custom_wallpaper">Custom watch dial background</string>
+    <string name="tap_to_open_apps">Tap crown or Apps to explore</string>
+    <string name="sync_live_time">Live Sync</string>
+    <string name="manual_time_mode">Custom Time</string>
+
+    <!-- Watch Face Studio -->
+    <string name="studio_title">Watch Face Studio</string>
+    <string name="studio_subtitle">Customize time, image, color, position, and complications</string>
+    <string name="pick_gallery_photo">Pick Photo</string>
+    <string name="clear_photo">Reset</string>
+    <string name="reset_defaults">Reset Defaults</string>
+    <string name="label_time_control">Time &amp; Format</string>
+    <string name="label_background_image">Dial Image &amp; Dimming</string>
+    <string name="label_time_color">Time Color</string>
+    <string name="label_time_position">Time Position</string>
+    <string name="label_dial_widgets">Dial Info &amp; Complications</string>
+
+    <!-- Fitness Suite -->
+    <string name="fitness_title">SW100 Fitness</string>
+    <string name="steps_label">Auto Steps</string>
+    <string name="heart_beat_label">Heart Beat</string>
+    <string name="rpm_label">RPM Cadence</string>
+    <string name="flow_label">Breath Flow</string>
+    <string name="grant_activity_permission">Enable Auto Step Sensor</string>
+    <string name="pulse_tap_instruction">Tap with each heartbeat or sensor pulse</string>
+
+    <!-- Notifications -->
+    <string name="alerts_title">All-App Notifications</string>
+    <string name="enable_notification_access">Enable All-App Access</string>
+    <string name="send_test_alert">Send Test Alert</string>
+    <string name="clear_all_alerts">Clear All</string>
+
+    <!-- Apps & Game -->
+    <string name="apps_title">SW100 App Hub</string>
+    <string name="game_title">Syska Moment Time</string>
+    <string name="game_subtitle">Tap right inside the glowing Moment Zone to chain combos</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Syska Moment Time",
+  "description": "Syska SW100 Moment Time smartwatch studio and companion app with customizable watch faces, live battery and date, auto step counter, heart pulse, RPM, breath flow, all-app notifications, app hub, and the Syska Moment Time arcade game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
